@@ -35,6 +35,11 @@
 					Click="unitsButtonClick"
                     Margin="0,0,0,12"/>
 
+			<Button Content="Trip Calculator"
+					HorizontalAlignment="Stretch"
+					Click="tripButtonClick"
+					Margin="0,0,0,12"/>
+
 			<Button Content="Exit"
                     HorizontalAlignment="Stretch"
                     Click="exitButtonClick"/>
